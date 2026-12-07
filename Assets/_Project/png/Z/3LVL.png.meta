@@ -1,0 +1,2353 @@
+fileFormatVersion: 2
+guid: 92cfd8289cfa4f84ebc9520bc6476dfe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9103174483719926569
+    second: 3LVL_0
+  - first:
+      213: 2689943042878949511
+    second: 3LVL_1
+  - first:
+      213: -4957208265459232399
+    second: 3LVL_2
+  - first:
+      213: 7072568792915760794
+    second: 3LVL_3
+  - first:
+      213: 7503813447900803395
+    second: 3LVL_4
+  - first:
+      213: 7028424662447815371
+    second: 3LVL_5
+  - first:
+      213: 1347116757732522568
+    second: 3LVL_6
+  - first:
+      213: 3471479793184044225
+    second: 3LVL_7
+  - first:
+      213: -2929749548290054979
+    second: 3LVL_8
+  - first:
+      213: 6552395636556008912
+    second: 3LVL_9
+  - first:
+      213: 3766223559846395070
+    second: 3LVL_10
+  - first:
+      213: 7045303664331569951
+    second: 3LVL_11
+  - first:
+      213: -911623103534391757
+    second: 3LVL_12
+  - first:
+      213: -6961323913896015433
+    second: 3LVL_13
+  - first:
+      213: -8027208268597286862
+    second: 3LVL_14
+  - first:
+      213: -5022103430739381450
+    second: 3LVL_15
+  - first:
+      213: 91829165053023060
+    second: 3LVL_16
+  - first:
+      213: 5356180293153946397
+    second: 3LVL_17
+  - first:
+      213: 1369017960902983186
+    second: 3LVL_18
+  - first:
+      213: 263750190380780459
+    second: 3LVL_19
+  - first:
+      213: 6138164387308299986
+    second: 3LVL_20
+  - first:
+      213: -918234835806427923
+    second: 3LVL_21
+  - first:
+      213: -7198716512698306528
+    second: 3LVL_22
+  - first:
+      213: -6831558255452832826
+    second: 3LVL_23
+  - first:
+      213: -6164876171958759344
+    second: 3LVL_24
+  - first:
+      213: 1982277603862975666
+    second: 3LVL_25
+  - first:
+      213: -496332745681086473
+    second: 3LVL_26
+  - first:
+      213: 2217248147379750043
+    second: 3LVL_27
+  - first:
+      213: 2019897479982123659
+    second: 3LVL_28
+  - first:
+      213: 783849760978734133
+    second: 3LVL_29
+  - first:
+      213: 3473381228723123239
+    second: 3LVL_30
+  - first:
+      213: 6589818259112145118
+    second: 3LVL_31
+  - first:
+      213: -2548862763332461460
+    second: 3LVL_32
+  - first:
+      213: 6018965853295706599
+    second: 3LVL_33
+  - first:
+      213: -2267802050853404646
+    second: 3LVL_34
+  - first:
+      213: -7624181158472897132
+    second: 3LVL_35
+  - first:
+      213: -8589675395372091305
+    second: 3LVL_36
+  - first:
+      213: 6794852363208460822
+    second: 3LVL_37
+  - first:
+      213: -8593007103119214257
+    second: 3LVL_38
+  - first:
+      213: -555210578472585664
+    second: 3LVL_39
+  - first:
+      213: -4714935526442156553
+    second: 3LVL_40
+  - first:
+      213: 4254828001728140433
+    second: 3LVL_41
+  - first:
+      213: -8824425224141381453
+    second: 3LVL_42
+  - first:
+      213: -652630441588776405
+    second: 3LVL_43
+  - first:
+      213: -267038118405586097
+    second: 3LVL_44
+  - first:
+      213: 2669865863508457751
+    second: 3LVL_45
+  - first:
+      213: 6927391811256697928
+    second: 3LVL_46
+  - first:
+      213: 6269543213963492840
+    second: 3LVL_47
+  - first:
+      213: 4348217399950261182
+    second: 3LVL_48
+  - first:
+      213: -7866253602836958310
+    second: 3LVL_49
+  - first:
+      213: -3444834027084456668
+    second: 3LVL_50
+  - first:
+      213: 7639762763201744794
+    second: 3LVL_51
+  - first:
+      213: 2358484531846532667
+    second: 3LVL_52
+  - first:
+      213: -1748519819487309888
+    second: 3LVL_53
+  - first:
+      213: 1882716174947937535
+    second: 3LVL_54
+  - first:
+      213: -570921500339233681
+    second: 3LVL_55
+  - first:
+      213: -5828369573278335058
+    second: 3LVL_56
+  - first:
+      213: 4236952392519543579
+    second: 3LVL_57
+  - first:
+      213: -5176608961372590049
+    second: 3LVL_58
+  - first:
+      213: 951350002368174111
+    second: 3LVL_59
+  - first:
+      213: 2605491584006260492
+    second: 3LVL_60
+  - first:
+      213: -7077161535154561180
+    second: 3LVL_61
+  - first:
+      213: 8132066541599212781
+    second: 3LVL_62
+  - first:
+      213: 2573351791589092757
+    second: 3LVL_63
+  - first:
+      213: 6116145379848730066
+    second: 3LVL_64
+  - first:
+      213: -34952620161178046
+    second: 3LVL_65
+  - first:
+      213: 837186569136624436
+    second: 3LVL_66
+  - first:
+      213: -120344365420142022
+    second: 3LVL_67
+  - first:
+      213: 2108669040619885672
+    second: 3LVL_68
+  - first:
+      213: 4920801964677856617
+    second: 3LVL_69
+  - first:
+      213: -2698439249636248970
+    second: 3LVL_70
+  - first:
+      213: 2209552384789308215
+    second: 3LVL_71
+  - first:
+      213: 1890109537921357085
+    second: 3LVL_72
+  - first:
+      213: -2517383586780331210
+    second: 3LVL_73
+  - first:
+      213: 1222887225300830338
+    second: 3LVL_74
+  - first:
+      213: -8929079855836393394
+    second: 3LVL_75
+  - first:
+      213: -1957517294655839605
+    second: 3LVL_76
+  - first:
+      213: 6275330588437707245
+    second: 3LVL_77
+  - first:
+      213: -3172450031801532448
+    second: 3LVL_78
+  - first:
+      213: 7862915140885374248
+    second: 3LVL_79
+  - first:
+      213: -1527284149318200240
+    second: 3LVL_80
+  - first:
+      213: 4071755724343389575
+    second: 3LVL_81
+  - first:
+      213: 5966409955687999151
+    second: 3LVL_82
+  - first:
+      213: 2541396571581074391
+    second: 3LVL_83
+  - first:
+      213: 7517350004948286362
+    second: 3LVL_84
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 3LVL_0
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 2087
+        width: 160
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc4979a9070ba180800000000000000
+      internalID: -9103174483719926569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_1
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 2105
+        width: 85
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78845d012f8945520800000000000000
+      internalID: 2689943042878949511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_2
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 2105
+        width: 85
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1711ca3d855743bb0800000000000000
+      internalID: -4957208265459232399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_3
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 2183
+        width: 63
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96d14758dfc62260800000000000000
+      internalID: 7072568792915760794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_4
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 2183
+        width: 63
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3413deee296e22860800000000000000
+      internalID: 7503813447900803395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_5
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 2077
+        width: 98
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcafbc70efaf98160800000000000000
+      internalID: 7028424662447815371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_6
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 2077
+        width: 98
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a7f97cd8be1b210800000000000000
+      internalID: 1347116757732522568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_7
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 1738
+        width: 602
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c47eadaa7c2d2030800000000000000
+      internalID: 3471479793184044225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_8
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 2152
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db46f4dee407757d0800000000000000
+      internalID: -2929749548290054979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_9
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1925
+        width: 121
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd8db88d19ceea50800000000000000
+      internalID: 6552395636556008912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_10
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 1904
+        width: 79
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebcf9559f50544430800000000000000
+      internalID: 3766223559846395070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_11
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1904
+        width: 79
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1bbd37ea52f5c160800000000000000
+      internalID: 7045303664331569951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_12
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 2050
+        width: 53
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e1bc80e934953f0800000000000000
+      internalID: -911623103534391757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_13
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 2050
+        width: 54
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9cbc178c8646f90800000000000000
+      internalID: -6961323913896015433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_14
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 1923
+        width: 102
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2382e241c90a99090800000000000000
+      internalID: -8027208268597286862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_15
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 1923
+        width: 103
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6333289b987ed4ab0800000000000000
+      internalID: -5022103430739381450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_16
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1723
+        width: 256
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453910b932e364100800000000000000
+      internalID: 91829165053023060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_17
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1655
+        width: 73
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b736e2999f45a40800000000000000
+      internalID: 5356180293153946397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_18
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1655
+        width: 74
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e70c2059abff210800000000000000
+      internalID: 1369017960902983186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_19
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1877
+        width: 60
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab8617966709a300800000000000000
+      internalID: 263750190380780459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_20
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 1877
+        width: 60
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6e6762df32f2550800000000000000
+      internalID: 6138164387308299986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_21
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1777
+        width: 124
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de46e572846c143f0800000000000000
+      internalID: -918234835806427923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_22
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 1777
+        width: 124
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020f0edd875091c90800000000000000
+      internalID: -7198716512698306528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_23
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1496
+        width: 179
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cbb85936fd6131a0800000000000000
+      internalID: -6831558255452832826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_24
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1685
+        width: 60
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050d026d8c5f17aa0800000000000000
+      internalID: -6164876171958759344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_25
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 1685
+        width: 60
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b417786af6728b10800000000000000
+      internalID: 1982277603862975666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_26
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 1652
+        width: 71
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7d84b5ffbac19f0800000000000000
+      internalID: -496332745681086473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_27
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 1652
+        width: 71
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94867b417f35ce10800000000000000
+      internalID: 2217248147379750043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_28
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 1696
+        width: 57
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a8a016e0e180c10800000000000000
+      internalID: 2019897479982123659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_29
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1375
+        width: 78
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c8960643bc0ea00800000000000000
+      internalID: 783849760978734133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_30
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 1375
+        width: 79
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7243d8323dde33030800000000000000
+      internalID: 3473381228723123239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_31
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 1573
+        width: 54
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed033c4daccb37b50800000000000000
+      internalID: 6589818259112145118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_32
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 1573
+        width: 53
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c195a32de90acd0800000000000000
+      internalID: -2548862763332461460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_33
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 1505
+        width: 86
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e185e0cd89a78350800000000000000
+      internalID: 6018965853295706599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_34
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 1505
+        width: 86
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a100bf1dc062780e0800000000000000
+      internalID: -2267802050853404646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_35
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 1588
+        width: 58
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d2ff981a7713690800000000000000
+      internalID: -7624181158472897132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_36
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 1280
+        width: 146
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758feeaecb75bc880800000000000000
+      internalID: -8589675395372091305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_37
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 1380
+        width: 86
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a8342493a2c4e50800000000000000
+      internalID: 6794852363208460822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_38
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 1380
+        width: 87
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49bb2241918fb880800000000000000
+      internalID: -8593007103119214257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_39
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 1473
+        width: 98
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0463a96abee7b48f0800000000000000
+      internalID: -555210578472585664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_40
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 1367
+        width: 82
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fdbb879e1f219eb0800000000000000
+      internalID: -4714935526442156553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_41
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 918
+        width: 139
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1941467468f2c0b30800000000000000
+      internalID: 4254828001728140433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_42
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 905
+        width: 84
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b06e003308598580800000000000000
+      internalID: -8824425224141381453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_43
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 905
+        width: 84
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22ae77321461f6f0800000000000000
+      internalID: -652630441588776405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_44
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 973
+        width: 63
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4342f20f3a4b4cf0800000000000000
+      internalID: -267038118405586097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_45
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 973
+        width: 62
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719fc587bd44d0520800000000000000
+      internalID: 2669865863508457751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_46
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 885
+        width: 97
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844c7e1462a032060800000000000000
+      internalID: 6927391811256697928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_47
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 892
+        width: 97
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed314ce554e10750800000000000000
+      internalID: 6269543213963492840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_48
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 876
+        width: 77
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb353affa8f75c30800000000000000
+      internalID: 4348217399950261182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_49
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 876
+        width: 76
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9334c1860475d290800000000000000
+      internalID: -7866253602836958310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_50
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 620
+        width: 441
+        height: 412
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42dd37134bd7130d0800000000000000
+      internalID: -3444834027084456668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_51
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 784
+        width: 100
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f85e481c3e50a60800000000000000
+      internalID: 7639762763201744794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_52
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 697
+        width: 78
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e47f89f250bb020800000000000000
+      internalID: 2358484531846532667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_53
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 697
+        width: 78
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf8abcfc720cb7e0800000000000000
+      internalID: -1748519819487309888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_54
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 836
+        width: 54
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc67a4d260c02a10800000000000000
+      internalID: 1882716174947937535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_55
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 836
+        width: 53
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c95a99beda318f0800000000000000
+      internalID: -570921500339233681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_56
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 751
+        width: 102
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eafbc0dc0c87d1fa0800000000000000
+      internalID: -5828369573278335058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_57
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 751
+        width: 102
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b6e5ea0cdacca30800000000000000
+      internalID: 4236952392519543579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_58
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 723
+        width: 76
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f107844939df828b0800000000000000
+      internalID: -5176608961372590049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_59
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 723
+        width: 76
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18d83469cfd33d00800000000000000
+      internalID: 951350002368174111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_60
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 580
+        width: 256
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0786f98ac0982420800000000000000
+      internalID: 2605491584006260492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_61
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 453
+        width: 73
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46fdd07841fd8cd90800000000000000
+      internalID: -7077161535154561180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_62
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 453
+        width: 73
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de44cdd1f67ead070800000000000000
+      internalID: 8132066541599212781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_63
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 654
+        width: 60
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d68cbf1d166b320800000000000000
+      internalID: 2573351791589092757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_64
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 654
+        width: 60
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5b78871d9e0e450800000000000000
+      internalID: 6116145379848730066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_65
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 603
+        width: 127
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246e253f6c2d38ff0800000000000000
+      internalID: -34952620161178046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_66
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 603
+        width: 127
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433dd10cfb84e9b00800000000000000
+      internalID: 837186569136624436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_67
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 564
+        width: 137
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32a960ff63745ef0800000000000000
+      internalID: -120344365420142022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_68
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 564
+        width: 137
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864130bf15f734d10800000000000000
+      internalID: 2108669040619885672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_69
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 325
+        width: 180
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96dfaaab0533a4440800000000000000
+      internalID: 4920801964677856617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_70
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 463
+        width: 60
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672b575acc73d8ad0800000000000000
+      internalID: -2698439249636248970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_71
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 463
+        width: 60
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733ebffef28e9ae10800000000000000
+      internalID: 2209552384789308215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_72
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 509
+        width: 66
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15516a4c940b3a10800000000000000
+      internalID: 1890109537921357085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_73
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 509
+        width: 66
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6334f8a27f4701dd0800000000000000
+      internalID: -2517383586780331210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_74
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 415
+        width: 109
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2884b68c37198f010800000000000000
+      internalID: 1222887225300830338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_75
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 415
+        width: 109
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4096cded29851480800000000000000
+      internalID: -8929079855836393394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_76
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 188
+        width: 80
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82ea52546085d4e0800000000000000
+      internalID: -1957517294655839605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_77
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 188
+        width: 80
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9f8fb0ce3761750800000000000000
+      internalID: 6275330588437707245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_78
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 351
+        width: 53
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0effac2218139f3d0800000000000000
+      internalID: -3172450031801532448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_79
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 351
+        width: 53
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825638f39afae1d60800000000000000
+      internalID: 7862915140885374248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_80
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 368
+        width: 85
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054ddc8782ffdcae0800000000000000
+      internalID: -1527284149318200240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_81
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 243
+        width: 85
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78da6a91248c18830800000000000000
+      internalID: 4071755724343389575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_82
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 368
+        width: 85
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa623294e32fcc250800000000000000
+      internalID: 5966409955687999151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_83
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 243
+        width: 85
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db4c7a87bad44320800000000000000
+      internalID: 2541396571581074391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 3LVL_84
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 164
+        width: 146
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b3939300ef25860800000000000000
+      internalID: 7517350004948286362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      3LVL_0: -9103174483719926569
+      3LVL_1: 2689943042878949511
+      3LVL_10: 3766223559846395070
+      3LVL_11: 7045303664331569951
+      3LVL_12: -911623103534391757
+      3LVL_13: -6961323913896015433
+      3LVL_14: -8027208268597286862
+      3LVL_15: -5022103430739381450
+      3LVL_16: 91829165053023060
+      3LVL_17: 5356180293153946397
+      3LVL_18: 1369017960902983186
+      3LVL_19: 263750190380780459
+      3LVL_2: -4957208265459232399
+      3LVL_20: 6138164387308299986
+      3LVL_21: -918234835806427923
+      3LVL_22: -7198716512698306528
+      3LVL_23: -6831558255452832826
+      3LVL_24: -6164876171958759344
+      3LVL_25: 1982277603862975666
+      3LVL_26: -496332745681086473
+      3LVL_27: 2217248147379750043
+      3LVL_28: 2019897479982123659
+      3LVL_29: 783849760978734133
+      3LVL_3: 7072568792915760794
+      3LVL_30: 3473381228723123239
+      3LVL_31: 6589818259112145118
+      3LVL_32: -2548862763332461460
+      3LVL_33: 6018965853295706599
+      3LVL_34: -2267802050853404646
+      3LVL_35: -7624181158472897132
+      3LVL_36: -8589675395372091305
+      3LVL_37: 6794852363208460822
+      3LVL_38: -8593007103119214257
+      3LVL_39: -555210578472585664
+      3LVL_4: 7503813447900803395
+      3LVL_40: -4714935526442156553
+      3LVL_41: 4254828001728140433
+      3LVL_42: -8824425224141381453
+      3LVL_43: -652630441588776405
+      3LVL_44: -267038118405586097
+      3LVL_45: 2669865863508457751
+      3LVL_46: 6927391811256697928
+      3LVL_47: 6269543213963492840
+      3LVL_48: 4348217399950261182
+      3LVL_49: -7866253602836958310
+      3LVL_5: 7028424662447815371
+      3LVL_50: -3444834027084456668
+      3LVL_51: 7639762763201744794
+      3LVL_52: 2358484531846532667
+      3LVL_53: -1748519819487309888
+      3LVL_54: 1882716174947937535
+      3LVL_55: -570921500339233681
+      3LVL_56: -5828369573278335058
+      3LVL_57: 4236952392519543579
+      3LVL_58: -5176608961372590049
+      3LVL_59: 951350002368174111
+      3LVL_6: 1347116757732522568
+      3LVL_60: 2605491584006260492
+      3LVL_61: -7077161535154561180
+      3LVL_62: 8132066541599212781
+      3LVL_63: 2573351791589092757
+      3LVL_64: 6116145379848730066
+      3LVL_65: -34952620161178046
+      3LVL_66: 837186569136624436
+      3LVL_67: -120344365420142022
+      3LVL_68: 2108669040619885672
+      3LVL_69: 4920801964677856617
+      3LVL_7: 3471479793184044225
+      3LVL_70: -2698439249636248970
+      3LVL_71: 2209552384789308215
+      3LVL_72: 1890109537921357085
+      3LVL_73: -2517383586780331210
+      3LVL_74: 1222887225300830338
+      3LVL_75: -8929079855836393394
+      3LVL_76: -1957517294655839605
+      3LVL_77: 6275330588437707245
+      3LVL_78: -3172450031801532448
+      3LVL_79: 7862915140885374248
+      3LVL_8: -2929749548290054979
+      3LVL_80: -1527284149318200240
+      3LVL_81: 4071755724343389575
+      3LVL_82: 5966409955687999151
+      3LVL_83: 2541396571581074391
+      3LVL_84: 7517350004948286362
+      3LVL_9: 6552395636556008912
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

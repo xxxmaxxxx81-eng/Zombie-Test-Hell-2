@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 70047668523130f42b78c77bcbcb9ee1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2541170420343137808
+    second: 1dev22_0
+  - first:
+      213: 1243221735583640087
+    second: 1dev22_1
+  - first:
+      213: -4898021354612678066
+    second: 1dev22_2
+  - first:
+      213: -4006208402466673146
+    second: 1dev22_3
+  - first:
+      213: 1862121465900701176
+    second: 1dev22_4
+  - first:
+      213: 8592652643503854273
+    second: 1dev22_5
+  - first:
+      213: 481736643030030016
+    second: 1dev22_6
+  - first:
+      213: 988681037959044106
+    second: 1dev22_7
+  - first:
+      213: -7484091204445595784
+    second: 1dev22_8
+  - first:
+      213: -890729686246262574
+    second: 1dev22_9
+  - first:
+      213: 8929106919207910821
+    second: 1dev22_10
+  - first:
+      213: 396525660796339573
+    second: 1dev22_11
+  - first:
+      213: -6030847625006222635
+    second: 1dev22_12
+  - first:
+      213: 6015924147633148380
+    second: 1dev22_13
+  - first:
+      213: 4418670620476662882
+    second: 1dev22_14
+  - first:
+      213: -5469591617038286207
+    second: 1dev22_15
+  - first:
+      213: -5703895794218616839
+    second: 1dev22_16
+  - first:
+      213: 4325961471595970280
+    second: 1dev22_17
+  - first:
+      213: 7618384343802599322
+    second: 1dev22_18
+  - first:
+      213: 1397661255647760256
+    second: 1dev22_19
+  - first:
+      213: 7830144571644789649
+    second: 1dev22_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 1dev22_0
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 491
+        width: 369
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016684a980d044320800000000000000
+      internalID: 2541170420343137808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_1
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 35
+        width: 738
+        height: 1118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ae186e49fc04110800000000000000
+      internalID: 1243221735583640087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_2
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 861
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42a800678bb60cb0800000000000000
+      internalID: -4898021354612678066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_3
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 588
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ee9ca0fa61768c0800000000000000
+      internalID: -4006208402466673146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_4
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 584
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f514a77b9597d910800000000000000
+      internalID: 1862121465900701176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_5
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 557
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c25e5ead0c3f3770800000000000000
+      internalID: 8592652643503854273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_6
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 568
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6181bace87fa600800000000000000
+      internalID: 481736643030030016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_7
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 550
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c96bf6a2088bd00800000000000000
+      internalID: 988681037959044106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_8
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 557
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8771564b3ba232890800000000000000
+      internalID: -7484091204445595784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_9
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 573
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d87564d11e73a3f0800000000000000
+      internalID: -890729686246262574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_10
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 576
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5adbed04f6f8aeb70800000000000000
+      internalID: 8929106919207910821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_11
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 561
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575c714dcfdb08500800000000000000
+      internalID: 396525660796339573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_12
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 559
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2fef0b9002e4ca0800000000000000
+      internalID: -6030847625006222635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_13
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 546
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd15e57732bdc7350800000000000000
+      internalID: 6015924147633148380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_14
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 474
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26467f8a485425d30800000000000000
+      internalID: 4418670620476662882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_15
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 456
+        width: 107
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1828af7476b1814b0800000000000000
+      internalID: -5469591617038286207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_16
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 235
+        width: 169
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f731c5eef0b7d0b0800000000000000
+      internalID: -5703895794218616839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_17
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 487
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eef08ad907e80c30800000000000000
+      internalID: 4325961471595970280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_18
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 456
+        width: 89
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9750ce5230f9b960800000000000000
+      internalID: 7618384343802599322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_19
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 206
+        width: 237
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f0633c18d756310800000000000000
+      internalID: 1397661255647760256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1dev22_20
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 471
+        width: 39
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19347d480034aac60800000000000000
+      internalID: 7830144571644789649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      1dev22_0: 2541170420343137808
+      1dev22_1: 1243221735583640087
+      1dev22_10: 8929106919207910821
+      1dev22_11: 396525660796339573
+      1dev22_12: -6030847625006222635
+      1dev22_13: 6015924147633148380
+      1dev22_14: 4418670620476662882
+      1dev22_15: -5469591617038286207
+      1dev22_16: -5703895794218616839
+      1dev22_17: 4325961471595970280
+      1dev22_18: 7618384343802599322
+      1dev22_19: 1397661255647760256
+      1dev22_2: -4898021354612678066
+      1dev22_20: 7830144571644789649
+      1dev22_3: -4006208402466673146
+      1dev22_4: 1862121465900701176
+      1dev22_5: 8592652643503854273
+      1dev22_6: 481736643030030016
+      1dev22_7: 988681037959044106
+      1dev22_8: -7484091204445595784
+      1dev22_9: -890729686246262574
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

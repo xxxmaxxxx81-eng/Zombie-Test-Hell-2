@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: 564a0b3d60f6d334486f98827aaa5e56
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6254522285398954591
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_0
+  - first:
+      213: 879467673736590098
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_1
+  - first:
+      213: 9074336904597735062
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_2
+  - first:
+      213: 7607090249584823925
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_3
+  - first:
+      213: -4589802589643395090
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_4
+  - first:
+      213: 5263235216524885278
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_5
+  - first:
+      213: 4413738210807572973
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_6
+  - first:
+      213: 4849047913482573207
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_7
+  - first:
+      213: 3652674015619154183
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_8
+  - first:
+      213: -2286678516567919210
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_9
+  - first:
+      213: -6115980840626615890
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_10
+  - first:
+      213: -6919182455280048363
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_11
+  - first:
+      213: 3250284508794615659
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_12
+  - first:
+      213: 3741280620016723185
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_13
+  - first:
+      213: 4158197980052482067
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_14
+  - first:
+      213: -581469659445367306
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_15
+  - first:
+      213: -1971234592411911860
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_16
+  - first:
+      213: -1513917811738596549
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_17
+  - first:
+      213: -2580705399077757511
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_18
+  - first:
+      213: -4811616384636435727
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_19
+  - first:
+      213: 5616436596555912771
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_20
+  - first:
+      213: -3365505080993601030
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_21
+  - first:
+      213: -7665472182220664589
+    second: IMG_20261023_181834-no-bg-preview (carve.photos)_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 450
+        width: 293
+        height: 403
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ade70b8e197339a0800000000000000
+      internalID: -6254522285398954591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_1
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 535
+        width: 146
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213328c803f743c00800000000000000
+      internalID: 879467673736590098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_2
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 539
+        width: 253
+        height: 305
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69604ca36558eed70800000000000000
+      internalID: 9074336904597735062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_3
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 463
+        width: 110
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e47d42740d19960800000000000000
+      internalID: 7607090249584823925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_4
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 463
+        width: 104
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef232fccdebd40c0800000000000000
+      internalID: -4589802589643395090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_5
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 605
+        width: 98
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1dba4a2b84ca0940800000000000000
+      internalID: 5263235216524885278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_6
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 468
+        width: 81
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9e0ca848fb04d30800000000000000
+      internalID: 4413738210807572973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_7
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 468
+        width: 82
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7955afdc2674b4340800000000000000
+      internalID: 4849047913482573207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_8
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 605
+        width: 98
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701874d1aa7e0b230800000000000000
+      internalID: 3652674015619154183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_9
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 23
+        width: 121
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695b37821061440e0800000000000000
+      internalID: -2286678516567919210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_10
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 23
+        width: 121
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea90b5d44dbaf1ba0800000000000000
+      internalID: -6115980840626615890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_11
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 291
+        width: 204
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517eae067302aff90800000000000000
+      internalID: -6919182455280048363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_12
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 299
+        width: 195
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6778ad3a845b1d20800000000000000
+      internalID: 3250284508794615659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_13
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 292
+        width: 185
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f46629d6e2bbe330800000000000000
+      internalID: 3741280620016723185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_14
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 292
+        width: 94
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31866c22803e4b930800000000000000
+      internalID: 4158197980052482067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_15
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 293
+        width: 78
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd671dec643ee7f0800000000000000
+      internalID: -581469659445367306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_16
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 291
+        width: 94
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49735e0594c4a4e0800000000000000
+      internalID: -1971234592411911860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_17
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 23
+        width: 119
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b2f2475cb7dfae0800000000000000
+      internalID: -1513917811738596549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_18
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 21
+        width: 115
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd990adc1e7f2cd0800000000000000
+      internalID: -2580705399077757511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_19
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 21
+        width: 114
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2cb462464b93db0800000000000000
+      internalID: -4811616384636435727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_20
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 19
+        width: 115
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3461831d35791fd40800000000000000
+      internalID: 5616436596555912771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_21
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 41
+        width: 78
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9aa95c5f25b41d0800000000000000
+      internalID: -3365505080993601030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IMG_20261023_181834-no-bg-preview (carve.photos)_22
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 37
+        width: 78
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f05917e9a5ce9590800000000000000
+      internalID: -7665472182220664589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IMG_20261023_181834-no-bg-preview (carve.photos)_0: -6254522285398954591
+      IMG_20261023_181834-no-bg-preview (carve.photos)_1: 879467673736590098
+      IMG_20261023_181834-no-bg-preview (carve.photos)_10: -6115980840626615890
+      IMG_20261023_181834-no-bg-preview (carve.photos)_11: -6919182455280048363
+      IMG_20261023_181834-no-bg-preview (carve.photos)_12: 3250284508794615659
+      IMG_20261023_181834-no-bg-preview (carve.photos)_13: 3741280620016723185
+      IMG_20261023_181834-no-bg-preview (carve.photos)_14: 4158197980052482067
+      IMG_20261023_181834-no-bg-preview (carve.photos)_15: -581469659445367306
+      IMG_20261023_181834-no-bg-preview (carve.photos)_16: -1971234592411911860
+      IMG_20261023_181834-no-bg-preview (carve.photos)_17: -1513917811738596549
+      IMG_20261023_181834-no-bg-preview (carve.photos)_18: -2580705399077757511
+      IMG_20261023_181834-no-bg-preview (carve.photos)_19: -4811616384636435727
+      IMG_20261023_181834-no-bg-preview (carve.photos)_2: 9074336904597735062
+      IMG_20261023_181834-no-bg-preview (carve.photos)_20: 5616436596555912771
+      IMG_20261023_181834-no-bg-preview (carve.photos)_21: -3365505080993601030
+      IMG_20261023_181834-no-bg-preview (carve.photos)_22: -7665472182220664589
+      IMG_20261023_181834-no-bg-preview (carve.photos)_3: 7607090249584823925
+      IMG_20261023_181834-no-bg-preview (carve.photos)_4: -4589802589643395090
+      IMG_20261023_181834-no-bg-preview (carve.photos)_5: 5263235216524885278
+      IMG_20261023_181834-no-bg-preview (carve.photos)_6: 4413738210807572973
+      IMG_20261023_181834-no-bg-preview (carve.photos)_7: 4849047913482573207
+      IMG_20261023_181834-no-bg-preview (carve.photos)_8: 3652674015619154183
+      IMG_20261023_181834-no-bg-preview (carve.photos)_9: -2286678516567919210
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

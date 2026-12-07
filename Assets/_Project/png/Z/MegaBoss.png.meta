@@ -1,0 +1,3653 @@
+fileFormatVersion: 2
+guid: 25cdd07767b47144f8e07eb7e169824b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7789371583843803039
+    second: MegaBoss_0
+  - first:
+      213: -5461787771505530326
+    second: MegaBoss_1
+  - first:
+      213: 4887394114182782363
+    second: MegaBoss_2
+  - first:
+      213: -3933127515981731300
+    second: MegaBoss_3
+  - first:
+      213: 3963067850508338854
+    second: MegaBoss_4
+  - first:
+      213: 3911313099182463108
+    second: MegaBoss_5
+  - first:
+      213: -3456812170196332778
+    second: MegaBoss_6
+  - first:
+      213: -2736134104654951595
+    second: MegaBoss_7
+  - first:
+      213: 4088468508740769195
+    second: MegaBoss_8
+  - first:
+      213: 7547381157070449852
+    second: MegaBoss_9
+  - first:
+      213: -67573737848124603
+    second: MegaBoss_10
+  - first:
+      213: -7126346361801095907
+    second: MegaBoss_11
+  - first:
+      213: -7513895391477339487
+    second: MegaBoss_12
+  - first:
+      213: 5193661023202130014
+    second: MegaBoss_13
+  - first:
+      213: -8787302645684375929
+    second: MegaBoss_14
+  - first:
+      213: 6747092651415336883
+    second: MegaBoss_15
+  - first:
+      213: 8478012937663616097
+    second: MegaBoss_16
+  - first:
+      213: 1287072229438799770
+    second: MegaBoss_17
+  - first:
+      213: 5106502484266780036
+    second: MegaBoss_18
+  - first:
+      213: -6207537694519647750
+    second: MegaBoss_19
+  - first:
+      213: 1761593275339596868
+    second: MegaBoss_20
+  - first:
+      213: -2792029449749832854
+    second: MegaBoss_21
+  - first:
+      213: 7624918912282545
+    second: MegaBoss_22
+  - first:
+      213: -1407183437889635045
+    second: MegaBoss_23
+  - first:
+      213: 5617379683452698127
+    second: MegaBoss_24
+  - first:
+      213: -2230176749170368223
+    second: MegaBoss_25
+  - first:
+      213: -7283577774852981996
+    second: MegaBoss_26
+  - first:
+      213: 2505250631641665070
+    second: MegaBoss_27
+  - first:
+      213: 5384321448021271974
+    second: MegaBoss_28
+  - first:
+      213: -1945837313207914009
+    second: MegaBoss_29
+  - first:
+      213: -7121151375125024778
+    second: MegaBoss_30
+  - first:
+      213: -3093756347032492934
+    second: MegaBoss_31
+  - first:
+      213: 4371938850705331279
+    second: MegaBoss_32
+  - first:
+      213: -5262071066573306868
+    second: MegaBoss_33
+  - first:
+      213: 3016033622524164653
+    second: MegaBoss_34
+  - first:
+      213: 7146313751762178735
+    second: MegaBoss_35
+  - first:
+      213: -3866814343801449868
+    second: MegaBoss_36
+  - first:
+      213: -2835967603247785540
+    second: MegaBoss_37
+  - first:
+      213: -6210609698553677165
+    second: MegaBoss_38
+  - first:
+      213: 8717190677051367440
+    second: MegaBoss_39
+  - first:
+      213: -1331459537031928426
+    second: MegaBoss_40
+  - first:
+      213: 2953026380240698797
+    second: MegaBoss_41
+  - first:
+      213: 8055814753450275071
+    second: MegaBoss_42
+  - first:
+      213: -560116058166801473
+    second: MegaBoss_43
+  - first:
+      213: -1726827231552958810
+    second: MegaBoss_44
+  - first:
+      213: 7974720784862129768
+    second: MegaBoss_45
+  - first:
+      213: 5410223479910158866
+    second: MegaBoss_46
+  - first:
+      213: -8841740729959484270
+    second: MegaBoss_47
+  - first:
+      213: 313960898221666052
+    second: MegaBoss_48
+  - first:
+      213: -5136404321706769379
+    second: MegaBoss_49
+  - first:
+      213: -7630878276460385251
+    second: MegaBoss_50
+  - first:
+      213: -540521185573517109
+    second: MegaBoss_51
+  - first:
+      213: 2811846829241557244
+    second: MegaBoss_52
+  - first:
+      213: 3384782472494134674
+    second: MegaBoss_53
+  - first:
+      213: 7124628458407838962
+    second: MegaBoss_54
+  - first:
+      213: 2029627466774492265
+    second: MegaBoss_55
+  - first:
+      213: -6974168444328912337
+    second: MegaBoss_56
+  - first:
+      213: 8935361182006468320
+    second: MegaBoss_57
+  - first:
+      213: 4928580163995008902
+    second: MegaBoss_58
+  - first:
+      213: -7889815427034119058
+    second: MegaBoss_59
+  - first:
+      213: 2901462830076647153
+    second: MegaBoss_60
+  - first:
+      213: -2356961109447068500
+    second: MegaBoss_61
+  - first:
+      213: -844697332882001860
+    second: MegaBoss_62
+  - first:
+      213: 2121402880180503460
+    second: MegaBoss_63
+  - first:
+      213: 1962486587919976689
+    second: MegaBoss_64
+  - first:
+      213: -6402126930568270595
+    second: MegaBoss_65
+  - first:
+      213: -2984603417471446320
+    second: MegaBoss_66
+  - first:
+      213: -8846928662610608
+    second: MegaBoss_67
+  - first:
+      213: 4949964428154728454
+    second: MegaBoss_68
+  - first:
+      213: -6144484243580677767
+    second: MegaBoss_69
+  - first:
+      213: -3934291671786727755
+    second: MegaBoss_70
+  - first:
+      213: -5067371601446172550
+    second: MegaBoss_71
+  - first:
+      213: 8302246671446007011
+    second: MegaBoss_72
+  - first:
+      213: -5462366264595843111
+    second: MegaBoss_73
+  - first:
+      213: 127227346684559390
+    second: MegaBoss_74
+  - first:
+      213: -1084933411453503704
+    second: MegaBoss_75
+  - first:
+      213: 7373818743546046755
+    second: MegaBoss_76
+  - first:
+      213: 6141414986949359223
+    second: MegaBoss_77
+  - first:
+      213: 3644155733145157300
+    second: MegaBoss_78
+  - first:
+      213: 3096689546001581474
+    second: MegaBoss_79
+  - first:
+      213: 907035880300529942
+    second: MegaBoss_80
+  - first:
+      213: -2414902868746450766
+    second: MegaBoss_81
+  - first:
+      213: 7938576017054356740
+    second: MegaBoss_82
+  - first:
+      213: 2957769888890614600
+    second: MegaBoss_83
+  - first:
+      213: 8455192498927445493
+    second: MegaBoss_84
+  - first:
+      213: -2559067413122542812
+    second: MegaBoss_85
+  - first:
+      213: -2668704650589105656
+    second: MegaBoss_86
+  - first:
+      213: -2080792993901576554
+    second: MegaBoss_87
+  - first:
+      213: -4096758574370840376
+    second: MegaBoss_88
+  - first:
+      213: -515806394564833004
+    second: MegaBoss_89
+  - first:
+      213: 1074020599488923289
+    second: MegaBoss_90
+  - first:
+      213: -7998367642902948600
+    second: MegaBoss_91
+  - first:
+      213: -4823931004699680099
+    second: MegaBoss_92
+  - first:
+      213: -5197323912276339792
+    second: MegaBoss_93
+  - first:
+      213: -3113172486735421191
+    second: MegaBoss_94
+  - first:
+      213: -7379908086715277142
+    second: MegaBoss_95
+  - first:
+      213: -9192478187157206662
+    second: MegaBoss_96
+  - first:
+      213: -7166548919209715644
+    second: MegaBoss_97
+  - first:
+      213: 4760183731285598410
+    second: MegaBoss_98
+  - first:
+      213: -6873343946596860664
+    second: MegaBoss_99
+  - first:
+      213: 4711774418216774312
+    second: MegaBoss_100
+  - first:
+      213: 4197802234488536010
+    second: MegaBoss_101
+  - first:
+      213: 9194556465457709544
+    second: MegaBoss_102
+  - first:
+      213: -9105682213991692534
+    second: MegaBoss_103
+  - first:
+      213: 7850534745009309165
+    second: MegaBoss_104
+  - first:
+      213: 1039808531804460468
+    second: MegaBoss_105
+  - first:
+      213: 5053358001048015284
+    second: MegaBoss_106
+  - first:
+      213: -2706987014874653137
+    second: MegaBoss_107
+  - first:
+      213: 6308672467562722120
+    second: MegaBoss_108
+  - first:
+      213: -3325598044581658554
+    second: MegaBoss_109
+  - first:
+      213: 8371196537470575198
+    second: MegaBoss_110
+  - first:
+      213: 6389977132589721600
+    second: MegaBoss_111
+  - first:
+      213: -643682291536691327
+    second: MegaBoss_112
+  - first:
+      213: 4339645925740048526
+    second: MegaBoss_113
+  - first:
+      213: -721019373385773926
+    second: MegaBoss_114
+  - first:
+      213: -425624623884502576
+    second: MegaBoss_115
+  - first:
+      213: 5800624467993327665
+    second: MegaBoss_116
+  - first:
+      213: 285033162171911027
+    second: MegaBoss_117
+  - first:
+      213: 7364881349903371885
+    second: MegaBoss_118
+  - first:
+      213: -7200093587213501552
+    second: MegaBoss_119
+  - first:
+      213: 1371614049661508744
+    second: MegaBoss_120
+  - first:
+      213: -5079135180645754131
+    second: MegaBoss_121
+  - first:
+      213: -2283323027394289036
+    second: MegaBoss_122
+  - first:
+      213: -7154528798073373348
+    second: MegaBoss_123
+  - first:
+      213: 4993799636448405966
+    second: MegaBoss_124
+  - first:
+      213: -6794776186472239182
+    second: MegaBoss_125
+  - first:
+      213: -4114341606227783809
+    second: MegaBoss_126
+  - first:
+      213: 8840269707340099671
+    second: MegaBoss_127
+  - first:
+      213: 8384427141703384767
+    second: MegaBoss_128
+  - first:
+      213: 9003316088409185438
+    second: MegaBoss_129
+  - first:
+      213: -8535668887661995251
+    second: MegaBoss_130
+  - first:
+      213: -2780717525574849300
+    second: MegaBoss_131
+  - first:
+      213: -1016927276022806613
+    second: MegaBoss_132
+  - first:
+      213: 8046486559189058286
+    second: MegaBoss_133
+  - first:
+      213: 7656027166895698717
+    second: MegaBoss_134
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MegaBoss_0
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 727
+        width: 189
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f18868f28691c60800000000000000
+      internalID: 7789371583843803039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_1
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 734
+        width: 190
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a27d8a5f4d334b0800000000000000
+      internalID: -5461787771505530326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_2
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 736
+        width: 189
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d13356d0383d340800000000000000
+      internalID: 4887394114182782363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_3
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 735
+        width: 190
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a2891ec59ba69c0800000000000000
+      internalID: -3933127515981731300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_4
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 736
+        width: 189
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6025a7635aff630800000000000000
+      internalID: 3963067850508338854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_5
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 740
+        width: 184
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4885a1a6a86c74630800000000000000
+      internalID: 3911313099182463108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_6
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 735
+        width: 171
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f433c65afe600d0800000000000000
+      internalID: -3456812170196332778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_7
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 717
+        width: 44
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55bc53a478c470ad0800000000000000
+      internalID: -2736134104654951595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_8
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 774
+        width: 69
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba55dd272782db830800000000000000
+      internalID: 4088468508740769195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_9
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 508
+        width: 67
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc29a3bc2fadb860800000000000000
+      internalID: 7547381157070449852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_10
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 503
+        width: 66
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bca6f1b0eef0ff0800000000000000
+      internalID: -67573737848124603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_11
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 505
+        width: 67
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15c27eadb12a1d90800000000000000
+      internalID: -7126346361801095907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_12
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 507
+        width: 66
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa6c87a3f749b790800000000000000
+      internalID: -7513895391477339487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_13
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 512
+        width: 61
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5831c3fe27931840800000000000000
+      internalID: 5193661023202130014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_14
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 513
+        width: 60
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ee1260dca3d0680800000000000000
+      internalID: -8787302645684375929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_15
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 517
+        width: 60
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b77242d40d72ad50800000000000000
+      internalID: 6747092651415336883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_16
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 571
+        width: 67
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1641b9e29d3f7a570800000000000000
+      internalID: 8478012937663616097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_17
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 545
+        width: 67
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f38fb9f599cd110800000000000000
+      internalID: 1287072229438799770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_18
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 566
+        width: 67
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4850f5b34f0fdd640800000000000000
+      internalID: 5106502484266780036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_19
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 571
+        width: 67
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af12f441b556ad9a0800000000000000
+      internalID: -6207537694519647750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_20
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 572
+        width: 67
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444655720cf627810800000000000000
+      internalID: 1761593275339596868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_21
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 570
+        width: 56
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b5b3d1208b049d0800000000000000
+      internalID: -2792029449749832854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_22
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 670
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf2537c2d61b1000800000000000000
+      internalID: 7624918912282545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_23
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 564
+        width: 54
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d76ca6e1ea87ce0800000000000000
+      internalID: -1407183437889635045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_24
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 661
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0eb1b85f01f4fd40800000000000000
+      internalID: 5617379683452698127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_25
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 562
+        width: 53
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1216d570012dc01e0800000000000000
+      internalID: -2230176749170368223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_26
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 581
+        width: 44
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b35f39a988bea90800000000000000
+      internalID: -7283577774852981996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_27
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 579
+        width: 44
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e03541d2074c220800000000000000
+      internalID: 2505250631641665070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_28
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 579
+        width: 44
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a523d164d3f8ba40800000000000000
+      internalID: 5384321448021271974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_29
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 582
+        width: 44
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1ba8be54ffef4e0800000000000000
+      internalID: -1945837313207914009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_30
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 582
+        width: 45
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff63e5cd869c2d90800000000000000
+      internalID: -7121151375125024778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_31
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 585
+        width: 43
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74a4896ef4c015d0800000000000000
+      internalID: -3093756347032492934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_32
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 584
+        width: 42
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f445500a83f3cac30800000000000000
+      internalID: 4371938850705331279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_33
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 587
+        width: 40
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04890e9e3e59f6b0800000000000000
+      internalID: -5262071066573306868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_34
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 665
+        width: 65
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2aff2d999a1bd920800000000000000
+      internalID: 3016033622524164653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_35
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 204
+        width: 726
+        height: 501
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa216439e7ecc2360800000000000000
+      internalID: 7146313751762178735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_36
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 643
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472545177d0565ac0800000000000000
+      internalID: -3866814343801449868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_37
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 635
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb956ed8d7e94a8d0800000000000000
+      internalID: -2835967603247785540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_38
+      rect:
+        serializedVersion: 2
+        x: 1589
+        y: 565
+        width: 55
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39abc17626b7fc9a0800000000000000
+      internalID: -6210609698553677165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_39
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 508
+        width: 36
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0106ef03cbea9f870800000000000000
+      internalID: 8717190677051367440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_40
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 498
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695e76efa94b58de0800000000000000
+      internalID: -1331459537031928426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_41
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 501
+        width: 36
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadba96d8d14bf820800000000000000
+      internalID: 2953026380240698797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_42
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 502
+        width: 36
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff031c336d00ccf60800000000000000
+      internalID: 8055814753450275071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_43
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 513
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbbc9f7a9611a38f0800000000000000
+      internalID: -560116058166801473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_44
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 484
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae80d238c31908e0800000000000000
+      internalID: -1726827231552958810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_45
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 297
+        width: 179
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ea1ac4d46ebae60800000000000000
+      internalID: 7974720784862129768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_46
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 460
+        width: 16
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212d5832799f41b40800000000000000
+      internalID: 5410223479910158866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_47
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 463
+        width: 16
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29479a2d6a3db4580800000000000000
+      internalID: -8841740729959484270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_48
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 464
+        width: 16
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f6dd306c96b5400800000000000000
+      internalID: 313960898221666052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_49
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 465
+        width: 16
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1403e5bb73d7b8b0800000000000000
+      internalID: -5136404321706769379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_50
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 463
+        width: 15
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c655f33aca91690800000000000000
+      internalID: -7630878276460385251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_51
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 474
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8415478deaf78f0800000000000000
+      internalID: -540521185573517109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_52
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 467
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf060cb1bcfa50720800000000000000
+      internalID: 2811846829241557244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_53
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 472
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2953bf2b9b929fe20800000000000000
+      internalID: 3384782472494134674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_54
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 473
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4c904c5d3cfd260800000000000000
+      internalID: 7124628458407838962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_55
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 451
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96438777d6faa2c10800000000000000
+      internalID: 2029627466774492265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_56
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 458
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a590820c6c63f90800000000000000
+      internalID: -6974168444328912337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_57
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 259
+        width: 97
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee5f4947a7c00c70800000000000000
+      internalID: 8935361182006468320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_58
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 263
+        width: 98
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f75f1eb85d56440800000000000000
+      internalID: 4928580163995008902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_59
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 266
+        width: 97
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e640c30dbaeb18290800000000000000
+      internalID: -7889815427034119058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_60
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 265
+        width: 98
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6d7b34211144820800000000000000
+      internalID: 2901462830076647153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_61
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 261
+        width: 91
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca43ff1db546a4fd0800000000000000
+      internalID: -2356961109447068500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_62
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 263
+        width: 89
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3039da40480744f0800000000000000
+      internalID: -844697332882001860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_63
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 256
+        width: 87
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a346aa0eacb07d10800000000000000
+      internalID: 2121402880180503460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_64
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 409
+        width: 12
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8407d67272c3b10800000000000000
+      internalID: 1962486587919976689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_65
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 448
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc24800a731727a0800000000000000
+      internalID: -6402126930568270595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_66
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 401
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d29232410f8496d0800000000000000
+      internalID: -2984603417471446320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_67
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 441
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d36b7e3c190eff0800000000000000
+      internalID: -8846928662610608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_68
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 446
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6007bfedb6ec1b440800000000000000
+      internalID: 4949964428154728454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_69
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 396
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9719365a2286abaa0800000000000000
+      internalID: -6144484243580677767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_70
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 406
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6df5cb1969669c0800000000000000
+      internalID: -3934291671786727755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_71
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 411
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7806e660641da9b0800000000000000
+      internalID: -5067371601446172550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_72
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 403
+        width: 12
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec55394c51873370800000000000000
+      internalID: 8302246671446007011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_73
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 402
+        width: 13
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7ffadb2d6c134b0800000000000000
+      internalID: -5462366264595843111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_74
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 404
+        width: 12
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1049d4099004c100800000000000000
+      internalID: 127227346684559390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_75
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 402
+        width: 12
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8277c5d7fca81f0f0800000000000000
+      internalID: -1084933411453503704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_76
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 275
+        width: 105
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329ed2f3411155660800000000000000
+      internalID: 7373818743546046755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_77
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 394
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776706b5460ba3550800000000000000
+      internalID: 6141414986949359223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_78
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 309
+        width: 173
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bef15ce454a29230800000000000000
+      internalID: 3644155733145157300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_79
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 362
+        width: 12
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a507113cb6a9fa20800000000000000
+      internalID: 3096689546001581474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_80
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 364
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619c8d3d350769c00800000000000000
+      internalID: 907035880300529942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_81
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 365
+        width: 12
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b8cb45b2aa8c7ed0800000000000000
+      internalID: -2414902868746450766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_82
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 365
+        width: 12
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405d5feb3dc7b2e60800000000000000
+      internalID: 7938576017054356740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_83
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 364
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843fba20b0c1c0920800000000000000
+      internalID: 2957769888890614600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_84
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 259
+        width: 58
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f52e1eb7c0e65570800000000000000
+      internalID: 8455192498927445493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_85
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 45
+        width: 195
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4239d8c0fbd5c7cd0800000000000000
+      internalID: -2559067413122542812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_86
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 271
+        width: 28
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802143b724bd6fad0800000000000000
+      internalID: -2668704650589105656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_87
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 275
+        width: 29
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69eff5bebc98f13e0800000000000000
+      internalID: -2080792993901576554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_88
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 274
+        width: 29
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0271c38c36527c0800000000000000
+      internalID: -4096758574370840376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_89
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 273
+        width: 30
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411961721dc77d8f0800000000000000
+      internalID: -515806394564833004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_90
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 276
+        width: 28
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9964df97b00b7ee00800000000000000
+      internalID: 1074020599488923289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_91
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 13
+        width: 71
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8059ac58107100190800000000000000
+      internalID: -7998367642902948600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_92
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 13
+        width: 72
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92e1eb3f44fd0db0800000000000000
+      internalID: -4823931004699680099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_93
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 228
+        width: 48
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3102a30756fd7b0800000000000000
+      internalID: -5197323912276339792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_94
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 274
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0ad9b1e1acbc4d0800000000000000
+      internalID: -3113172486735421191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_95
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 281
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa0ad4012bc459990800000000000000
+      internalID: -7379908086715277142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_96
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 282
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79c7f8eac1cd6080800000000000000
+      internalID: -9192478187157206662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_97
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 275
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4489b0d5abd4b8c90800000000000000
+      internalID: -7166548919209715644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_98
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 84
+        width: 209
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac02fd012e19f0240800000000000000
+      internalID: 4760183731285598410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_99
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 262
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d330cd81afc90a0800000000000000
+      internalID: -6873343946596860664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_100
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 265
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa659b8ed5936140800000000000000
+      internalID: 4711774418216774312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_101
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 78
+        width: 106
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbb70034e6914a30800000000000000
+      internalID: 4197802234488536010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_102
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 246
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1c0e6f360a99f70800000000000000
+      internalID: 9194556465457709544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_103
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 252
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07ce65354e12a180800000000000000
+      internalID: -9105682213991692534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_104
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 54
+        width: 66
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de54425b1c3b2fc60800000000000000
+      internalID: 7850534745009309165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_105
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 198
+        width: 19
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b510acb9542e6e00800000000000000
+      internalID: 1039808531804460468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_106
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 214
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1585ff352212640800000000000000
+      internalID: 5053358001048015284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_107
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 236
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e1dc6f6a9de6ad0800000000000000
+      internalID: -2706987014874653137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_108
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 23
+        width: 179
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843fc593f28ec8750800000000000000
+      internalID: 6308672467562722120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_109
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 117
+        width: 49
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6400afeb23a19d1d0800000000000000
+      internalID: -3325598044581658554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_110
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 97
+        width: 52
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e52e9e8f5e67c2470800000000000000
+      internalID: 8371196537470575198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_111
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 137
+        width: 65
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00821e6b852cda850800000000000000
+      internalID: 6389977132589721600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_112
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 208
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ffeb0cd5e2117f0800000000000000
+      internalID: -643682291536691327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_113
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 149
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80f4be1af4893c30800000000000000
+      internalID: 4339645925740048526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_114
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 177
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c8a2533bc6ef5f0800000000000000
+      internalID: -721019373385773926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_115
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 186
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d974bdd8a0e71af0800000000000000
+      internalID: -425624623884502576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_116
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 176
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1387e2a7835ff7050800000000000000
+      internalID: 5800624467993327665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_117
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 171
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b867c9624a4f300800000000000000
+      internalID: 285033162171911027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_118
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 156
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ec3e12190553660800000000000000
+      internalID: 7364881349903371885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_119
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 148
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b3298b701241c90800000000000000
+      internalID: -7200093587213501552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_120
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 155
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c520706b3f80310800000000000000
+      internalID: 1371614049661508744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_121
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 80
+        width: 25
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea9b6fa6794389b0800000000000000
+      internalID: -5079135180645754131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_122
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 25
+        width: 38
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472a1bcddc10050e0800000000000000
+      internalID: -2283323027394289036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_123
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 129
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5db887e6f106bc90800000000000000
+      internalID: -7154528798073373348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_124
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 114
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec96bf1af4a8d4540800000000000000
+      internalID: 4993799636448405966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_125
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 106
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bfe9050f0b14b1a0800000000000000
+      internalID: -6794776186472239182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_126
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 85
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7fce2c9b1ce6e6c0800000000000000
+      internalID: -4114341606227783809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_127
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 86
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75037a80672feaa70800000000000000
+      internalID: 8840269707340099671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_128
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 13
+        width: 24
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbebf5210187b5470800000000000000
+      internalID: 8384427141703384767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_129
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 57
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c5032e74432fc70800000000000000
+      internalID: 9003316088409185438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_130
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 49
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b9d8ede563b8980800000000000000
+      internalID: -8535668887661995251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_131
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 66
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec6863b428e869d0800000000000000
+      internalID: -2780717525574849300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_132
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 35
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba74146c70623e1f0800000000000000
+      internalID: -1016927276022806613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_133
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 30
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee24b6ab4ecdaaf60800000000000000
+      internalID: 8046486559189058286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaBoss_134
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 18
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13fe89152caf3a60800000000000000
+      internalID: 7656027166895698717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MegaBoss_0: 7789371583843803039
+      MegaBoss_1: -5461787771505530326
+      MegaBoss_10: -67573737848124603
+      MegaBoss_100: 4711774418216774312
+      MegaBoss_101: 4197802234488536010
+      MegaBoss_102: 9194556465457709544
+      MegaBoss_103: -9105682213991692534
+      MegaBoss_104: 7850534745009309165
+      MegaBoss_105: 1039808531804460468
+      MegaBoss_106: 5053358001048015284
+      MegaBoss_107: -2706987014874653137
+      MegaBoss_108: 6308672467562722120
+      MegaBoss_109: -3325598044581658554
+      MegaBoss_11: -7126346361801095907
+      MegaBoss_110: 8371196537470575198
+      MegaBoss_111: 6389977132589721600
+      MegaBoss_112: -643682291536691327
+      MegaBoss_113: 4339645925740048526
+      MegaBoss_114: -721019373385773926
+      MegaBoss_115: -425624623884502576
+      MegaBoss_116: 5800624467993327665
+      MegaBoss_117: 285033162171911027
+      MegaBoss_118: 7364881349903371885
+      MegaBoss_119: -7200093587213501552
+      MegaBoss_12: -7513895391477339487
+      MegaBoss_120: 1371614049661508744
+      MegaBoss_121: -5079135180645754131
+      MegaBoss_122: -2283323027394289036
+      MegaBoss_123: -7154528798073373348
+      MegaBoss_124: 4993799636448405966
+      MegaBoss_125: -6794776186472239182
+      MegaBoss_126: -4114341606227783809
+      MegaBoss_127: 8840269707340099671
+      MegaBoss_128: 8384427141703384767
+      MegaBoss_129: 9003316088409185438
+      MegaBoss_13: 5193661023202130014
+      MegaBoss_130: -8535668887661995251
+      MegaBoss_131: -2780717525574849300
+      MegaBoss_132: -1016927276022806613
+      MegaBoss_133: 8046486559189058286
+      MegaBoss_134: 7656027166895698717
+      MegaBoss_14: -8787302645684375929
+      MegaBoss_15: 6747092651415336883
+      MegaBoss_16: 8478012937663616097
+      MegaBoss_17: 1287072229438799770
+      MegaBoss_18: 5106502484266780036
+      MegaBoss_19: -6207537694519647750
+      MegaBoss_2: 4887394114182782363
+      MegaBoss_20: 1761593275339596868
+      MegaBoss_21: -2792029449749832854
+      MegaBoss_22: 7624918912282545
+      MegaBoss_23: -1407183437889635045
+      MegaBoss_24: 5617379683452698127
+      MegaBoss_25: -2230176749170368223
+      MegaBoss_26: -7283577774852981996
+      MegaBoss_27: 2505250631641665070
+      MegaBoss_28: 5384321448021271974
+      MegaBoss_29: -1945837313207914009
+      MegaBoss_3: -3933127515981731300
+      MegaBoss_30: -7121151375125024778
+      MegaBoss_31: -3093756347032492934
+      MegaBoss_32: 4371938850705331279
+      MegaBoss_33: -5262071066573306868
+      MegaBoss_34: 3016033622524164653
+      MegaBoss_35: 7146313751762178735
+      MegaBoss_36: -3866814343801449868
+      MegaBoss_37: -2835967603247785540
+      MegaBoss_38: -6210609698553677165
+      MegaBoss_39: 8717190677051367440
+      MegaBoss_4: 3963067850508338854
+      MegaBoss_40: -1331459537031928426
+      MegaBoss_41: 2953026380240698797
+      MegaBoss_42: 8055814753450275071
+      MegaBoss_43: -560116058166801473
+      MegaBoss_44: -1726827231552958810
+      MegaBoss_45: 7974720784862129768
+      MegaBoss_46: 5410223479910158866
+      MegaBoss_47: -8841740729959484270
+      MegaBoss_48: 313960898221666052
+      MegaBoss_49: -5136404321706769379
+      MegaBoss_5: 3911313099182463108
+      MegaBoss_50: -7630878276460385251
+      MegaBoss_51: -540521185573517109
+      MegaBoss_52: 2811846829241557244
+      MegaBoss_53: 3384782472494134674
+      MegaBoss_54: 7124628458407838962
+      MegaBoss_55: 2029627466774492265
+      MegaBoss_56: -6974168444328912337
+      MegaBoss_57: 8935361182006468320
+      MegaBoss_58: 4928580163995008902
+      MegaBoss_59: -7889815427034119058
+      MegaBoss_6: -3456812170196332778
+      MegaBoss_60: 2901462830076647153
+      MegaBoss_61: -2356961109447068500
+      MegaBoss_62: -844697332882001860
+      MegaBoss_63: 2121402880180503460
+      MegaBoss_64: 1962486587919976689
+      MegaBoss_65: -6402126930568270595
+      MegaBoss_66: -2984603417471446320
+      MegaBoss_67: -8846928662610608
+      MegaBoss_68: 4949964428154728454
+      MegaBoss_69: -6144484243580677767
+      MegaBoss_7: -2736134104654951595
+      MegaBoss_70: -3934291671786727755
+      MegaBoss_71: -5067371601446172550
+      MegaBoss_72: 8302246671446007011
+      MegaBoss_73: -5462366264595843111
+      MegaBoss_74: 127227346684559390
+      MegaBoss_75: -1084933411453503704
+      MegaBoss_76: 7373818743546046755
+      MegaBoss_77: 6141414986949359223
+      MegaBoss_78: 3644155733145157300
+      MegaBoss_79: 3096689546001581474
+      MegaBoss_8: 4088468508740769195
+      MegaBoss_80: 907035880300529942
+      MegaBoss_81: -2414902868746450766
+      MegaBoss_82: 7938576017054356740
+      MegaBoss_83: 2957769888890614600
+      MegaBoss_84: 8455192498927445493
+      MegaBoss_85: -2559067413122542812
+      MegaBoss_86: -2668704650589105656
+      MegaBoss_87: -2080792993901576554
+      MegaBoss_88: -4096758574370840376
+      MegaBoss_89: -515806394564833004
+      MegaBoss_9: 7547381157070449852
+      MegaBoss_90: 1074020599488923289
+      MegaBoss_91: -7998367642902948600
+      MegaBoss_92: -4823931004699680099
+      MegaBoss_93: -5197323912276339792
+      MegaBoss_94: -3113172486735421191
+      MegaBoss_95: -7379908086715277142
+      MegaBoss_96: -9192478187157206662
+      MegaBoss_97: -7166548919209715644
+      MegaBoss_98: 4760183731285598410
+      MegaBoss_99: -6873343946596860664
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
